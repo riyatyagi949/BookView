@@ -33,7 +33,8 @@ export const fetchBookById = async (id) => {
   try {
     const response = await axios.get(`${API_BASE_URL}/books/${id}`);
     return response.data;
-  } catch (error) {
+  } 
+  catch (error) {
     console.error("Error fetching book by ID:", getErrorMessage(error));
     return null;
   }
@@ -43,7 +44,8 @@ export const fetchAllBooks = async () => {
   try {
     const response = await axios.get(`${API_BASE_URL}/books/all`);
     return response.data;
-  } catch (error) {
+  }
+  catch (error) {
     console.error("Error fetching all books:", getErrorMessage(error));
     return [];
   }
